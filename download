@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Executive Summary</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Executive One Pager</h1></header>
+
+<div class="container">
+<div class="card">
+<h2>Key Findings</h2>
+<ul>
+<li>Cloud infrastructure improves scalability</li>
+<li>Supports remote accessibility</li>
+<li>Reduces operational cost</li>
+<li>Improves business continuity</li>
+<li>Enhances collaboration and productivity</li>
+</ul>
+</div>
+</div>
+</body>
+</html>

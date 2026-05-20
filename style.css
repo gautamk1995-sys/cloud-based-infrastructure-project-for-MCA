@@ -1,0 +1,46 @@
+# Cloud Infrastructure — Decision Support Site
+
+A four-page, browser-resident decision-support tool for evaluating cloud-migration readiness, total cost of ownership, and migration sequencing for mid-sized Indian enterprises.
+
+Built as the implementation artifact for the MCA project **“Implementation of Cloud-Based Infrastructure in Business Operations: A Professional Study by an Information Technology Engineer”**.
+
+## Live Site
+After deployment to GitHub Pages, the site will be reachable at:
+
+https://git-maddy.github.io/cloud-infra-in-business-operations/
+
+---
+
+## Pages
+
+| File | Purpose |
+|------|----------|
+| index.html | Project overview / landing page |
+| readiness.html | Cloud readiness assessment |
+| calculator.html | Cloud TCO calculator |
+| onepager.html | Executive printable summary |
+
+---
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Chart.js CDN
+- GitHub Pages
+
+---
+
+## Project Artifacts
+
+- MCA Final Report
+- Presentation Slides
+- Cloud Infrastructure Analysis
+- Readiness Assessment Tool
+- Cost Optimization Calculator
+
+---
+
+## Author
+Gautam Kumar Chauhan

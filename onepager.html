@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cloud Cost Calculator</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function calculate(){
+let users = document.getElementById('users').value;
+let result = users * 1500;
+document.getElementById('output').innerHTML =
+"Estimated Monthly Cost: ₹" + result;
+}
+</script>
+</head>
+<body>
+<header><h1>Cloud TCO Calculator</h1></header>
+
+<div class="container">
+<div class="card">
+<h2>Estimate Cost</h2>
+<input type="number" id="users" placeholder="Enter Number of Users">
+<button onclick="calculate()">Calculate</button>
+<h3 id="output"></h3>
+</div>
+</div>
+</body>
+</html>
